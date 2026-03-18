@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Marcus, Engenheiro de Software em formação especializado em Java e AWS.">
+    <meta name="author" content="Marcus">
+    <meta property="og:title" content="Portfólio | Marcus">
+    <meta property="og:description" content="Engenheiro de Software & Analista de Dados">
+    <meta property="og:type" content="website">
+    <title>Portfólio | Marcus Nunes</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+</head>
+<body>
+
+    <header class="navbar">
+        <nav aria-label="Navegação principal">
+            <div class="logo">M<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="#sobre-mim">Sobre</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="sobre-mim" class="container">
+            <div class="content-box">
+                <h1>Marcus</h1>
+                <p class="subtitle">Engenheiro de Software em Formação & Analista de Dados</p>
+                <p>Paulistano, 32 anos. Atualmente no 3º semestre de Engenharia de Software, realizando uma transição estratégica da área de Recursos Humanos para o desenvolvimento de soluções tecnológicas.</p>
+                <p>Combinando visão de negócios com o desenvolvimento backend em Java, Python e SQL.</p>
+            </div>
+        </section>
+
+        <section id="formacao" class="container bg-light">
+            <h2>Formação Acadêmica</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Bacharelado em Engenharia de Software</h3>
+                    <p>UNINTER | 3º Semestre</p>
+                </div>
+                <div class="card">
+                    <h3>MBA em Psicologia Organizacional</h3>
+                    <p>EducaMais</p>
+                </div>
+                <div class="card">
+                    <h3>Tecnólogo em Gestão de RH</h3>
+                    <p>EducaMais</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="container">
+            <h2>Projetos de Destaque</h2>
+            <div class="portfolio-grid">
+                <article class="project-card">
+                    <h3>PDF Unify</h3>
+                    <p>Ferramenta para manipulação e unificação de documentos PDF desenvolvida com foco em produtividade.</p>
+                    <a href="https://github.com/MarcusNunes-dev/PDF-Unifier" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
+                </article>
+                <article class="project-card">
+                    <h3>Automação com VBA+API+SQL</h3>
+                    <p>Automação com ETL, fazendo requisição com API para a querie no sistema TOTVS RM.</p>
+                    <a href="https://github.com/MarcusNunes-dev/sequencia-violada" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="contato" class="container bg-dark">
+            <h2>Contato</h2>
+            <form id="form-contato" class="contact-form">
+                <div class="form-group">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" email="email" placeholder="exemplo@dominio.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" message="mensagem" rows="5" placeholder="Como posso ajudar?" required></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Enviar Mensagem</button>
+            </form>
+            <div id="status-envio"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+    <footer>
+    <p>© 2025 Marcus. Feito com HTML, CSS e JS.</p>
+    </footer>
+</body>
+</html>
