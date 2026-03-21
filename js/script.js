@@ -93,3 +93,17 @@ function marcarErro(campo) {
     campo.classList.remove('campo-erro');
   }, { once: true }); // { once: true } remove o listener automaticamente após disparar
 }
+
+// =============================================
+// TOGGLE DE IMAGEM DOS PROJETOS
+// =============================================
+document.querySelectorAll('.btn-preview').forEach(botao => {
+  botao.addEventListener('click', function () {
+    const imagem = this.closest('.project-card').querySelector('.project-preview');
+    const estaVisivel = imagem.classList.toggle('visivel');
+
+    this.textContent = estaVisivel
+      ? 'Ocultar imagem do projeto'
+      : 'Visualizar imagem do projeto';
+  });
+});

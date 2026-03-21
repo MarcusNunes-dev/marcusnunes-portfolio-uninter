@@ -6,21 +6,19 @@
   <title>Portfólio | Marcus</title>
 
   <!-- SEO -->
-  <meta name="description" content="Portfólio de Marcus, Engenheiro de Software em formação especializado em Java e AWS.">
-  <meta name="author" content="Marcus">
+  <meta name="description" content="Portfólio de Marcus, Engenheiro de Software em formação especializado em Python e Java.">
+  <meta name="author" content="Marcus Vinicius Nunes">
 
   <!-- Open Graph -->
   <meta property="og:title" content="Portfólio | Marcus">
   <meta property="og:description" content="Engenheiro de Software em Formação & Analista de Dados">
   <meta property="og:type" content="website">
 
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="assets/favicon.png">
 
   <!-- Fonte -->
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../css/estilo.css">
 </head>
 <body>
 
@@ -54,7 +52,7 @@
        
         <div class="hero-photo-wrapper">
           <img
-            src="C:\Users\marcu\Desktop\Projeto Aplicações Web e Móveis\imagens\Foto Marcus.jpeg"
+            src="../imagens/Foto-Marcus.jpeg"
             alt="Foto de Marcus"
             class="hero-photo"
           >
@@ -64,7 +62,7 @@
           <h1>Marcus</h1>
           <p class="subtitle">Engenheiro de Software em Formação & Analista de Dados</p>
           <p>Paulistano, 32 anos. Atualmente no 3º semestre de Engenharia de Software, realizando uma transição estratégica da área de Recursos Humanos para o desenvolvimento de soluções tecnológicas.</p>
-          <p>Combinando visão analítica de processos humanos com o desenvolvimento backend em Java e AWS.</p>
+          <p>Combinando visão analítica de processos humanos com o desenvolvimento backend em Python e Java.</p>
         </div>
 
       </div>
@@ -80,11 +78,11 @@
         </div>
         <div class="card">
           <h3>MBA em Psicologia Organizacional</h3>
-          <p><"Unimais"></p>
+          <p>UNIMAIS | Concluído</p>
         </div>
         <div class="card">
           <h3>Tecnólogo em Gestão de RH</h3>
-          <p><"Unimais"></p>
+          <p>UNIMAIS | Concluído</p>
         </div>
       </div>
     </section>
@@ -95,15 +93,23 @@
       <div class="portfolio-grid">
 
         <article class="project-card">
-          <h3>PDF Unify</h3>
-          <p>Ferramenta para manipulação e unificação de documentos PDF desenvolvida com foco em produtividade.</p>
-          <a href="https://github.com/MarcusNunes-dev/PDF-Unifier" target="_blank" rel="noopener noreferrer" class="btn-link">Ver no GitHub</a>
+            <h3>PDF Unify</h3>
+            <p>Ferramenta para manipulação e unificação de documentos PDF desenvolvida com foco em produtividade.</p>
+            <div class="project-actions">
+                <a href="https://github.com/MarcusNunes-dev/PDF-Unifier" target="_blank" rel="noopener noreferrer" class="btn-link">Ver no GitHub</a>
+                <button class="btn-preview">Visualizar imagem do projeto</button>
+            </div>
+            <img src="../imagens/Projeto-PDF.jpeg" alt="Preview do projeto PDF Unify" class="project-preview">
         </article>
 
         <article class="project-card">
           <h3>Projeto ETL</h3>
           <p>ETL com requisição do SQL (TOTVS RM) via API utilizando VBA.</p>
-          <a href="https://github.com/MarcusNunes-dev/sequencia-violada" target="_blank" rel="noopener noreferrer" class="btn-link">Ver no GitHub</a>
+          <div class="project-actions">
+            <a href="https://github.com/MarcusNunes-dev/sequencia-violada" target="_blank" rel="noopener noreferrer" class="btn-link">Ver no GitHub</a>
+            <button class="btn-preview">Visualizar imagem do projeto</button>
+            </div>
+            <img src="../imagens/Projeto-ETL.jpeg" alt="Preview do projeto ETL" class="project-preview">
         </article>
 
       </div>
@@ -142,6 +148,6 @@
     <p>© 2025 Marcus Vinicius Nunes. Feito com HTML, CSS e JS.</p>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="../js/script.js"></script>
 </body>
 </html>
